@@ -16,10 +16,17 @@
     }, "SyzyfVersioning" : [
         {
             "MinModVersionRange": "7.3.0-beta0",
-            "MaxModVersionRange": "7.3.0-beta99",
+            "MaxModVersionRange": "7.3.0-beta3",
             "MinAUVersionRange": "2026.9.29",
             "MaxAUVersionRange": "2026.9.29",
-            "AllowedChannels": "release"
+            "AllowedChannels": "public previous"
+        },
+        {
+            "MinModVersionRange": "7.3.0-beta4",
+            "MaxModVersionRange": "7.3.0-beta4",
+            "MinAUVersionRange": "2026.9.29",
+            "MaxAUVersionRange": "2026.12.2",
+            "AllowedChannels": "public previous, release"
         }
     ]
 }
