@@ -31,9 +31,9 @@
         {
             "MinModVersionRange": "7.3.0",
             "MaxModVersionRange": "7.3.0",
-            "MinAUVersionRange": "2026.12.1",
+            "MinAUVersionRange": "2026.9.29",
             "MaxAUVersionRange": "2026.12.2",
-            "AllowedChannels": "release"
+            "AllowedChannels": "public previous, release"
         }
     ]
 }
